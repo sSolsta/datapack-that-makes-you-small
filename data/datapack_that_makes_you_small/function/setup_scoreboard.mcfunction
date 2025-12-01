@@ -1,0 +1,5 @@
+scoreboard objectives remove datapack_that_makes_you_small_death_noticer
+scoreboard objectives remove datapack_that_makes_you_small_death_time
+
+scoreboard objectives add datapack_that_makes_you_small_death_noticer deathCount "death :33"
+scoreboard objectives add datapack_that_makes_you_small_death_time minecraft.custom:minecraft.time_since_death "death time :33"
