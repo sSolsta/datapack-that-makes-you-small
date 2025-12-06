@@ -1,7 +1,9 @@
 {
     "pack": {
         "description": "You're small now. I hope that's okay.",
-		"min_format": 88,
-        "max_format": 88
+        "pack_format": 57,
+        "supported_formats": [57, 94],
+		"min_format": 57,
+        "max_format": [94, 1]
     }
 }
